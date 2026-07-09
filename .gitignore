@@ -1,0 +1,11 @@
+# Build artifacts / downloaded payloads
+dist/
+Prebuilt/
+
+# Xcode user state
+ChromiumNightlySigner.xcodeproj/xcuserdata/
+ChromiumNightlySigner.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+DerivedData/
+
+.DS_Store
